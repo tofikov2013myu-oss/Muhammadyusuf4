@@ -1,0 +1,21 @@
+.car{
+    text-align: center;
+    border: 1px solid rgb(0, 147, 7);
+    background-color: rgb(0, 147, 7);
+    color: aliceblue;
+}
+.green{
+    background-color: rgb(0, 147, 7);
+    color: aliceblue;
+}
+.table, th, td{
+    border: 1px solid rgb(230, 230, 152);
+}
+table{
+    width: 70%; 
+}
+.no{
+    text-align: center;background-color: black;
+    color: aliceblue;
+
+}
